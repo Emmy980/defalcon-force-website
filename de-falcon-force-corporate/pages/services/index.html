@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services | De Falcon Force Ltd. - Security Solutions</title>
+  <meta name="description" content="Comprehensive security services including manned guarding, executive protection, event security, CCTV surveillance, patrol services, and security consulting.">
+  <link rel="stylesheet" href="/css/theme.css">
+<script src="https://cdn.moda.app/runtime-libs/tailwind-browser-4.1.13-index.global.min.js"></script></head>
+<body class="bg-white dark:bg-[#0A2342] transition-colors duration-300">
+
+  <!-- Navigation -->
+  <nav id="navbar" class="nav-sticky bg-[#0A2342]/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <a href="/" class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-lg flex items-center justify-center">
+            <svg class="w-7 h-7 text-[#0A2342]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"></path></svg>
+          </div>
+          <div class="hidden sm:block">
+            <span class="text-white font-bold text-xl tracking-tight">De Falcon Force</span>
+            <span class="block text-[#C9A227] text-xs font-medium tracking-wider">SECURITY SOLUTIONS</span>
+          </div>
+        </a>
+        <div class="hidden lg:flex items-center gap-8">
+          <a href="/" class="text-white/80 hover:text-[#C9A227] transition-colors">Home</a>
+          <a href="/about" class="text-white/80 hover:text-[#C9A227] transition-colors">About</a>
+          <a href="/services" class="text-white font-medium hover:text-[#C9A227] transition-colors">Services</a>
+          <a href="/careers" class="text-white/80 hover:text-[#C9A227] transition-colors">Careers</a>
+          <a href="/faq" class="text-white/80 hover:text-[#C9A227] transition-colors">FAQ</a>
+          <a href="/contact" class="text-white/80 hover:text-[#C9A227] transition-colors">Contact</a>
+        </div>
+        <div class="hidden lg:flex items-center gap-4">
+          <button id="theme-toggle" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors" aria-label="Toggle theme">
+            <svg id="sun-icon" class="w-5 h-5 text-[#C9A227] hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+            <svg id="moon-icon" class="w-5 h-5 text-[#C9A227]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+          </button>
+          <a href="/request-service" class="btn-accent text-sm">Request Service</a>
+        </div>
+        <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center" aria-label="Open menu">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu">
+    <div class="flex flex-col h-full bg-[#0A2342] p-6">
+      <div class="flex items-center justify-between mb-10">
+        <span class="text-white font-bold text-xl">Menu</span>
+        <button id="mobile-menu-close" class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center" aria-label="Close menu">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-4">
+        <a href="/" class="text-white/80 text-lg py-3 border-b border-white/10">Home</a>
+        <a href="/about" class="text-white/80 text-lg py-3 border-b border-white/10">About Us</a>
+        <a href="/services" class="text-white text-lg font-medium py-3 border-b border-white/10">Services</a>
+        <a href="/careers" class="text-white/80 text-lg py-3 border-b border-white/10">Careers</a>
+        <a href="/faq" class="text-white/80 text-lg py-3 border-b border-white/10">FAQ</a>
+        <a href="/contact" class="text-white/80 text-lg py-3 border-b border-white/10">Contact</a>
+      </nav>
+      <div class="mt-auto"><a href="/request-service" class="btn-accent w-full text-center justify-center">Request Service</a></div>
+    </div>
+  </div>
+
+  <!-- Page Header -->
+  <section class="pt-32 pb-20 bg-gradient-to-br from-[#0A2342] to-[#0d2d54] relative overflow-hidden">
+    <div class="absolute inset-0 hero-pattern opacity-50"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="text-center">
+        <span class="inline-block text-[#C9A227] font-semibold text-sm tracking-wider uppercase mb-4">Our Services</span>
+        <h1 class="text-4xl lg:text-5xl font-bold text-white mb-6">Comprehensive Security Solutions</h1>
+        <p class="text-white/70 text-lg max-w-2xl mx-auto">Tailored security services designed to meet your unique protection needs</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="py-20 bg-white dark:bg-[#0A2342]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Manned Guarding -->
+      <div id="manned-guarding" class="mb-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="w-16 h-16 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-[#0A2342] dark:text-white mb-4">Manned Guarding</h2>
+            <p class="text-[#4B5563] dark:text-white/70 mb-6 leading-relaxed">
+              Professional security personnel deployed to protect your premises around the clock. Our trained guards provide vigilant protection for residential, commercial, and corporate environments.
+            </p>
+            <div class="space-y-3 mb-8">
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Residential Security</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Estate Security</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Office &amp; Commercial Security</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Corporate Security</span>
+              </div>
+            </div>
+            <a href="/request-service" class="btn-primary inline-flex">Request This Service</a>
+          </div>
+          <div class="bg-[#F5F1E8] dark:bg-[#061729] rounded-2xl p-8">
+            <h3 class="text-xl font-bold text-[#0A2342] dark:text-white mb-4">Key Benefits</h3>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-[#0A2342] dark:bg-[#C9A227] rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <span class="text-white dark:text-[#0A2342] font-bold text-sm">1</span>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-[#0A2342] dark:text-white">24/7 Protection</h4>
+                  <p class="text-[#4B5563] dark:text-white/70 text-sm">Round-the-clock security coverage</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-[#0A2342] dark:bg-[#C9A227] rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <span class="text-white dark:text-[#0A2342] font-bold text-sm">2</span>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-[#0A2342] dark:text-white">Trained Personnel</h4>
+                  <p class="text-[#4B5563] dark:text-white/70 text-sm">Professionally trained security officers</p>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="w-8 h-8 bg-[#0A2342] dark:bg-[#C9A227] rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+                  <span class="text-white dark:text-[#0A2342] font-bold text-sm">3</span>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-[#0A2342] dark:text-white">Incident Reporting</h4>
+                  <p class="text-[#4B5563] dark:text-white/70 text-sm">Detailed security reports and logs</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event Security -->
+      <div id="event-security" class="mb-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1 bg-[#F5F1E8] dark:bg-[#061729] rounded-2xl p-8">
+            <h3 class="text-xl font-bold text-[#0A2342] dark:text-white mb-4">Events We Secure</h3>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white dark:bg-[#0A2342] rounded-xl p-4 text-center">
+                <svg class="w-8 h-8 text-[#C9A227] mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
+                <span class="text-sm font-medium text-[#0A2342] dark:text-white">Conferences</span>
+              </div>
+              <div class="bg-white dark:bg-[#0A2342] rounded-xl p-4 text-center">
+                <svg class="w-8 h-8 text-[#C9A227] mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path></svg>
+                <span class="text-sm font-medium text-[#0A2342] dark:text-white">Concerts</span>
+              </div>
+              <div class="bg-white dark:bg-[#0A2342] rounded-xl p-4 text-center">
+                <svg class="w-8 h-8 text-[#C9A227] mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                <span class="text-sm font-medium text-[#0A2342] dark:text-white">Weddings</span>
+              </div>
+              <div class="bg-white dark:bg-[#0A2342] rounded-xl p-4 text-center">
+                <svg class="w-8 h-8 text-[#C9A227] mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path></svg>
+                <span class="text-sm font-medium text-[#0A2342] dark:text-white">VIP Events</span>
+              </div>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2">
+            <div class="w-16 h-16 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-[#0A2342] dark:text-white mb-4">Event Security</h2>
+            <p class="text-[#4B5563] dark:text-white/70 mb-6 leading-relaxed">
+              Comprehensive security solutions for events of all sizes. From intimate gatherings to large-scale conferences, we ensure your event runs safely and smoothly.
+            </p>
+            <div class="space-y-3 mb-8">
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Crowd Management</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Access Control</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Emergency Response Planning</span>
+              </div>
+            </div>
+            <a href="/request-service" class="btn-primary inline-flex">Request This Service</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive Protection -->
+      <div id="executive-protection" class="mb-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="w-16 h-16 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-[#0A2342] dark:text-white mb-4">Executive Protection</h2>
+            <p class="text-[#4B5563] dark:text-white/70 mb-6 leading-relaxed">
+              Discreet, professional close protection services for executives, VIPs, and high-profile individuals. Our trained protection officers ensure your safety without compromising your privacy.
+            </p>
+            <div class="space-y-3 mb-8">
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">VIP Escort Services</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Personal Security Detail</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Close Protection Officers</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Executive Travel Security</span>
+              </div>
+            </div>
+            <a href="/request-service" class="btn-primary inline-flex">Request This Service</a>
+          </div>
+          <div class="bg-[#0A2342] dark:bg-[#061729] rounded-2xl p-8 text-white">
+            <h3 class="text-xl font-bold mb-6">Why Choose Our Executive Protection?</h3>
+            <div class="space-y-4">
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-[#C9A227] rounded-lg flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold">Discreet Protection</h4>
+                  <p class="text-white/70 text-sm">Professional, low-profile security presence</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-[#C9A227] rounded-lg flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold">Threat Assessment</h4>
+                  <p class="text-white/70 text-sm">Comprehensive risk analysis and planning</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 bg-[#C9A227] rounded-lg flex items-center justify-center flex-shrink-0">
+                  <svg class="w-5 h-5 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold">24/7 Availability</h4>
+                  <p class="text-white/70 text-sm">Round-the-clock protection services</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Patrol Services -->
+      <div id="patrol-services" class="mb-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1 bg-[#F5F1E8] dark:bg-[#061729] rounded-2xl p-8">
+            <h3 class="text-xl font-bold text-[#0A2342] dark:text-white mb-6">Our Patrol Services Include</h3>
+            <div class="space-y-4">
+              <div class="bg-white dark:bg-[#0A2342] rounded-xl p-4 flex items-center gap-4">
+                <div class="w-12 h-12 bg-[#0A2342] dark:bg-[#C9A227] rounded-lg flex items-center justify-center">
+                  <svg class="w-6 h-6 text-white dark:text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-[#0A2342] dark:text-white">Mobile Patrol</h4>
+                  <p class="text-[#4B5563] dark:text-white/70 text-sm">Regular patrol rounds of your property</p>
+                </div>
+              </div>
+              <div class="bg-white dark:bg-[#0A2342] rounded-xl p-4 flex items-center gap-4">
+                <div class="w-12 h-12 bg-[#0A2342] dark:bg-[#C9A227] rounded-lg flex items-center justify-center">
+                  <svg class="w-6 h-6 text-white dark:text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-[#0A2342] dark:text-white">Alarm Response</h4>
+                  <p class="text-[#4B5563] dark:text-white/70 text-sm">Immediate response to alarm activations</p>
+                </div>
+              </div>
+              <div class="bg-white dark:bg-[#0A2342] rounded-xl p-4 flex items-center gap-4">
+                <div class="w-12 h-12 bg-[#0A2342] dark:bg-[#C9A227] rounded-lg flex items-center justify-center">
+                  <svg class="w-6 h-6 text-white dark:text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-[#0A2342] dark:text-white">Rapid Response Team</h4>
+                  <p class="text-[#4B5563] dark:text-white/70 text-sm">Swift response to security incidents</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="order-1 lg:order-2">
+            <div class="w-16 h-16 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-[#0A2342] dark:text-white mb-4">Patrol Services</h2>
+            <p class="text-[#4B5563] dark:text-white/70 mb-6 leading-relaxed">
+              Mobile patrol services that provide visible security presence and rapid response capabilities. Our patrol teams monitor your property and respond swiftly to any security concerns.
+            </p>
+            <a href="/request-service" class="btn-primary inline-flex">Request This Service</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Security Consulting -->
+      <div id="security-consulting" class="mb-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="w-16 h-16 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-[#0A2342] dark:text-white mb-4">Security Consulting</h2>
+            <p class="text-[#4B5563] dark:text-white/70 mb-6 leading-relaxed">
+              Expert security consulting services to identify vulnerabilities and develop comprehensive security strategies tailored to your specific needs.
+            </p>
+            <div class="space-y-3 mb-8">
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Security Audits</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Risk Assessments</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Security Planning</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Vulnerability Assessments</span>
+              </div>
+            </div>
+            <a href="/request-service" class="btn-primary inline-flex">Request This Service</a>
+          </div>
+          <div class="bg-[#F5F1E8] dark:bg-[#061729] rounded-2xl p-8">
+            <h3 class="text-xl font-bold text-[#0A2342] dark:text-white mb-4">Our Consulting Process</h3>
+            <div class="space-y-4">
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-[#C9A227] rounded-full flex items-center justify-center text-[#0A2342] font-bold">1</div>
+                <span class="text-[#4B5563] dark:text-white/70">Initial Assessment &amp; Site Survey</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-[#C9A227] rounded-full flex items-center justify-center text-[#0A2342] font-bold">2</div>
+                <span class="text-[#4B5563] dark:text-white/70">Risk Analysis &amp; Threat Identification</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-[#C9A227] rounded-full flex items-center justify-center text-[#0A2342] font-bold">3</div>
+                <span class="text-[#4B5563] dark:text-white/70">Security Strategy Development</span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 bg-[#C9A227] rounded-full flex items-center justify-center text-[#0A2342] font-bold">4</div>
+                <span class="text-[#4B5563] dark:text-white/70">Implementation &amp; Monitoring</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CCTV & Surveillance -->
+      <div id="cctv-surveillance" class="mb-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="order-2 lg:order-1">
+            <img src="../../images/b2f713d4-bf34-4598-962b-6dee51ae05dc.png" alt="CCTV Surveillance Center" class="rounded-2xl shadow-2xl w-full">
+          </div>
+          <div class="order-1 lg:order-2">
+            <div class="w-16 h-16 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-xl flex items-center justify-center mb-6">
+              <svg class="w-8 h-8 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+            </div>
+            <h2 class="text-3xl font-bold text-[#0A2342] dark:text-white mb-4">CCTV &amp; Surveillance</h2>
+            <p class="text-[#4B5563] dark:text-white/70 mb-6 leading-relaxed">
+              State-of-the-art CCTV installation and monitoring services. Our surveillance solutions provide comprehensive coverage and real-time monitoring capabilities.
+            </p>
+            <div class="space-y-3 mb-8">
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">CCTV Installation</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">24/7 Monitoring Services</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Access Control Systems</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                <span class="text-[#4B5563] dark:text-white/70">Integrated Surveillance Solutions</span>
+              </div>
+            </div>
+            <a href="/request-service" class="btn-primary inline-flex">Request This Service</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Security Training -->
+      <div id="security-training">
+        <div class="bg-[#0A2342] rounded-2xl p-8 lg:p-12">
+          <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <div class="w-16 h-16 bg-[#C9A227] rounded-xl flex items-center justify-center mb-6">
+                <svg class="w-8 h-8 text-[#0A2342]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+              </div>
+              <h2 class="text-3xl font-bold text-white mb-4">Security Training</h2>
+              <p class="text-white/70 mb-6 leading-relaxed">
+                Comprehensive security training programs designed to enhance security awareness and prepare your team for emergency situations.
+              </p>
+              <div class="space-y-3 mb-8">
+                <div class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                  <span class="text-white/70">Security Awareness Training</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                  <span class="text-white/70">Staff Security Training</span>
+                </div>
+                <div class="flex items-center gap-3">
+                  <svg class="w-5 h-5 text-[#C9A227]" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                  <span class="text-white/70">Emergency Response Training</span>
+                </div>
+              </div>
+              <a href="/request-service" class="btn-accent inline-flex">Request Training</a>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+              <div class="bg-white/10 rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-[#C9A227] mb-2">100+</div>
+                <div class="text-white/70 text-sm">Trained Personnel</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-[#C9A227] mb-2">10+</div>
+                <div class="text-white/70 text-sm">Training Programs</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-[#C9A227] mb-2">24/7</div>
+                <div class="text-white/70 text-sm">Support Available</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-6 text-center">
+                <div class="text-3xl font-bold text-[#C9A227] mb-2">100%</div>
+                <div class="text-white/70 text-sm">Client Satisfaction</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 bg-[#F5F1E8] dark:bg-[#061729]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl lg:text-4xl font-bold text-[#0A2342] dark:text-white mb-6">Need a Custom Security Solution?</h2>
+      <p class="text-[#4B5563] dark:text-white/70 text-lg mb-10">Contact us to discuss your specific security requirements</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/request-service" class="btn-accent text-lg px-10 py-4 justify-center">Request Service</a>
+        <a href="/contact" class="btn-primary text-lg px-10 py-4 justify-center">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#0A2342] pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-8 mb-12">
+        <div>
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 bg-gradient-to-br from-[#C9A227] to-[#D4B54A] rounded-lg flex items-center justify-center">
+              <svg class="w-6 h-6 text-[#0A2342]" fill="currentColor" viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"></path></svg>
+            </div>
+            <span class="text-white font-bold text-lg">De Falcon Force</span>
+          </div>
+          <p class="text-white/60 text-sm">Professional security services across Nigeria.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2">
+            <li><a href="/" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">Home</a></li>
+            <li><a href="/about" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">About Us</a></li>
+            <li><a href="/services" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">Services</a></li>
+            <li><a href="/contact" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Services</h4>
+          <ul class="space-y-2">
+            <li><a href="#manned-guarding" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">Manned Guarding</a></li>
+            <li><a href="#event-security" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">Event Security</a></li>
+            <li><a href="#executive-protection" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">Executive Protection</a></li>
+            <li><a href="#cctv-surveillance" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">CCTV &amp; Surveillance</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact</h4>
+          <ul class="space-y-2">
+            <li class="text-white/60 text-sm">Shelter Origin Estate, Azhata, Abuja</li>
+            <li><a href="tel:+2348056579090" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">+234 805 657 9090</a></li>
+            <li><a href="mailto:info@defalconforce.com" class="text-white/60 hover:text-[#C9A227] text-sm transition-colors">info@defalconforce.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-white/10 pt-8 text-center">
+        <p class="text-white/60 text-sm">© 2024 De Falcon Force Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/2348056579090?text=Hello%20De%20Falcon%20Force%20Ltd.%2C%20I%20would%20like%20to%20inquire%20about%20your%20security%20services." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+  </a>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-top" class="scroll-top" aria-label="Scroll to top">
+    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+  </button>
+
+  <script>
+    // Theme Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const sunIcon = document.getElementById('sun-icon');
+    const moonIcon = document.getElementById('moon-icon');
+    const html = document.documentElement;
+    function setTheme(theme) {
+      html.setAttribute('data-theme', theme);
+      localStorage.setItem('theme', theme);
+      if (theme === 'dark') { sunIcon.classList.remove('hidden'); moonIcon.classList.add('hidden'); }
+      else { sunIcon.classList.add('hidden'); moonIcon.classList.remove('hidden'); }
+    }
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    setTheme(savedTheme);
+    themeToggle.addEventListener('click', () => setTheme(html.getAttribute('data-theme') === 'light' ? 'dark' : 'light'));
+
+    // Mobile Menu
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenuClose = document.getElementById('mobile-menu-close');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => { mobileMenu.classList.add('open'); document.body.style.overflow = 'hidden'; });
+    mobileMenuClose.addEventListener('click', () => { mobileMenu.classList.remove('open'); document.body.style.overflow = ''; });
+
+    // Scroll to Top
+    const scrollTopBtn = document.getElementById('scroll-top');
+    window.addEventListener('scroll', () => scrollTopBtn.classList.toggle('visible', window.scrollY > 500));
+    scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // Navbar scroll
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 100));
+  </script>
+
+</body></html>
